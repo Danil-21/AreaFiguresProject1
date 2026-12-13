@@ -22,3 +22,25 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Скомпилированные файлы
+*.class
+
+# Папки сборки (Maven / Gradle / IDE)
+target/
+build/
+out/
+bin/
+
+# Файлы IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/
+build.xml
+
+# OS
+.DS_Store
+Thumbs.db
